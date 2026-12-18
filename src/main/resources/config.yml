@@ -1,0 +1,21 @@
+config-version: 1
+
+# Timeout in seconds for Modrinth API HTTP requests.
+timeout-seconds: 15
+
+# Only offer updates whose version_type is "release" (stable releases).
+stable-only: true
+
+# Loaders sent to Modrinth when checking compatibility.
+# For Paper/Spigot servers the usual values are paper, spigot and bukkit.
+loaders:
+  - paper
+  - spigot
+  - bukkit
+
+# Optional override of the Minecraft version used for compatibility checks.
+# Leave empty to auto-detect from the server.
+game-version: ''
+
+# Number of recent backups to keep per plugin. Set to -1 to keep all.
+backups-to-keep: 5

@@ -1,0 +1,25 @@
+name: PluginUpdater
+version: "${project.version}"
+main: dev.leonel.pluginupdater.PluginUpdater
+api-version: "1.20"
+author: Leonel
+description: A multi-provider Minecraft plugin updater with automatic backups, integrity checks, and plugin restoration.
+commands:
+  pluginupdater:
+    description: Check and update plugins via configured providers.
+    usage: /<command> <check|list|update|restore> [plugin|all]
+    aliases: [pu, pupdate]
+    permission: pluginupdater.command
+permissions:
+  pluginupdater.command:
+    description: Allows using the /pluginupdater command.
+    default: op
+  pluginupdater.check:
+    description: Allows checking for plugin updates.
+    default: op
+  pluginupdater.update:
+    description: Allows downloading and applying plugin updates.
+    default: op
+  pluginupdater.restore:
+    description: Allows restoring backed up plugin jars.
+    default: op
